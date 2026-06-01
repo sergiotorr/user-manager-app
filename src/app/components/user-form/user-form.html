@@ -1,0 +1,21 @@
+<h2>Nuevo Usuario</h2>
+
+<input
+  [(ngModel)]="name"
+  placeholder="Nombre"
+/>
+
+<br><br>
+
+<input
+  [(ngModel)]="job"
+  placeholder="Puesto"
+/>
+
+<br><br>
+
+<button
+  (click)="createUser()"
+>
+  Crear Usuario
+</button>
